@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WyMedRx Pharma — Serving for a Healthier Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@400;500;600;700;800&display=swap"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- NAV -->
+ <nav id="mainNav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#" onclick="showPage('home'); return false;">
+      <div class="nav-logo-mark">
+        <img src="logo.png" alt="WyMedRx Logo" height="44" style="display:block; width:auto;"/>
+      </div>
+      <div class="nav-logo-text">
+        <span class="nav-brand">WyMedRx Pharma<sup>™</sup></span>
+        <span class="nav-tagline">Private Limited</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home'); return false;" data-page="home" class="nav-link active">Home</a></li>
+      <li><a href="#" onclick="showPage('products'); return false;" data-page="products" class="nav-link">Products</a></li>
+      <li><a href="#" onclick="showPage('specialties'); return false;" data-page="specialties" class="nav-link">Specialties</a></li>
+      <li><a href="#" onclick="showPage('about'); return false;" data-page="about" class="nav-link">About</a></li>
+      <li><a href="#" onclick="showPage('contact'); return false;" data-page="contact" class="nav-link nav-cta">Contact Us</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+  <div class="nav-progress-bar" id="navProgress"></div>
+</nav>
+
+  <!-- HOME -->
+  <div class="page active" id="page-home">
+    <section class="hero" id="heroSection">
+      <canvas class="hero-canvas" id="heroCanvas"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <div class="hero-eyebrow"><span class="eyebrow-dot"></span>India's Trusted Pharmaceutical Brand</div>
+          <h1 class="hero-title">
+            <span class="hero-line reveal-word">Serving</span>
+            <span class="hero-line hero-line-accent reveal-word">for a Healthier</span>
+            <span class="hero-line hero-line-script reveal-word">Life.</span>
+          </h1>
+          <p class="hero-desc">WyMedRx Pharma delivers scientifically formulated medicines across Pediatrics, Gynecology, and General Practice — committed to a <strong>Malnutrition-Free India.</strong></p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="showPage('products')"><span>Explore Products</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="btn btn-ghost" onclick="showPage('about')">Our Story</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="counter" data-target="25">0</span><span class="stat-suffix">+</span><span class="stat-label">Products</span></div>
+            <div class="stat-divider"></div>
+            <div class="hero-stat"><span class="counter" data-target="3">0</span><span class="stat-label">Specialties</span></div>
+            <div class="stat-divider"></div>
+            <div class="hero-stat"><span class="counter" data-target="33">0</span><span class="stat-label">Nutrients in WyVita</span></div>
+            <div class="stat-divider"></div>
+            <div class="hero-stat"><span class="counter" data-target="100">0</span><span class="stat-suffix">%</span><span class="stat-label">RDA Coverage</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orb hero-orb-1"></div>
+          <div class="hero-orb hero-orb-2"></div>
+          <div class="hero-orb hero-orb-3"></div>
+          <div class="hcards-stack">
+            <div class="hcard hcard-back"><div class="hcard-icon">🍇</div><div class="hcard-name">WyVita™</div><div class="hcard-sub">33 Powerful Nutrients</div><div class="hcard-pill">Nutritional</div></div>
+            <div class="hcard hcard-mid"><div class="hcard-icon">🌸</div><div class="hcard-name">EveElite™</div><div class="hcard-sub">Women's Health</div><div class="hcard-pill" style="background:rgba(238,90,36,.12);color:#ee5a24">Gynecology</div></div>
+            <div class="hcard hcard-front"><div class="hcard-icon">💊</div><div class="hcard-name">Pandofine™</div><div class="hcard-sub">PPI Therapy Range</div><div class="hcard-pill" style="background:rgba(16,172,132,.12);color:#10ac84">Gastro</div></div>
+          </div>
+          <div class="hbadge hbadge-1"><span>🏆</span><div><b>WHO-GMP</b><small>Certified</small></div></div>
+          <div class="hbadge hbadge-2"><span>🇮🇳</span><div><b>ICMR-NIN</b><small>Compliant</small></div></div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint"><span>Scroll to explore</span><div class="scroll-mouse"><div class="scroll-wheel"></div></div></div>
+    </section>
+
+    <div class="mission-ribbon">
+      <div class="container"><div class="ribbon-inner">
+        <div class="ribbon-flag">🇮🇳</div>
+        <p><strong>Mission: Malnutrition-Free India</strong> — Nutritional deficiency always co-exists with every disease. So, every prescription needs WyVita™.</p>
+        <button onclick="openModal('wyvita_syrup')">Learn More ›</button>
+      </div></div>
+    </div>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head text-center" data-reveal>
+          <span class="eyebrow">Therapeutic Areas</span>
+          <h2 class="section-title">Three Specialties.<br/><em>Countless Lives Touched.</em></h2>
+          <p class="section-desc">From newborns to mothers, from gastric relief to complete nutrition — WyMedRx covers the full spectrum of essential healthcare.</p>
+        </div>
+        <div class="spec-grid" data-stagger>
+          <div class="spec-card spec-ped" onclick="filterProducts('PED'); showPage('products');">
+            <div class="spec-card-bg"></div>
+            <div class="spec-card-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M6 24c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <span class="spec-card-label">PED</span>
+            <h3 class="spec-card-title">Pediatrics</h3>
+            <p class="spec-card-desc">Specialized nutritional and digestive solutions for growing children — syrups, drops, and enzyme combinations.</p>
+            <span class="spec-card-count">5 Products</span>
+            <div class="spec-card-arrow">→</div>
+          </div>
+          <div class="spec-card spec-gyn" onclick="filterProducts('GYN'); showPage('products');">
+            <div class="spec-card-bg"></div>
+            <div class="spec-card-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4c-4 0-7 2.9-7 6.5 0 2.8 2 5.2 4.8 6V18h-2.4v2.4H11.8v2.4h4.4v-2.4H18.6V18H16.2v-1.5C19 15.7 21 13.3 21 10.5 21 6.9 18 4 14 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+            <span class="spec-card-label">GYN</span>
+            <h3 class="spec-card-title">Gynecology</h3>
+            <p class="spec-card-desc">Complete women's health portfolio — pregnancy nutrition, iron therapy, and intimate hygiene care.</p>
+            <span class="spec-card-count">10 Products</span>
+            <div class="spec-card-arrow">→</div>
+          </div>
+          <div class="spec-card spec-gp" onclick="filterProducts('ALL'); showPage('products');">
+            <div class="spec-card-bg"></div>
+            <div class="spec-card-icon"><svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="5" width="20" height="18" rx="3" stroke="currentColor" stroke-width="2"/><path d="M10 14h8M14 10v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4 10h20" stroke="currentColor" stroke-width="2"/></svg></div>
+            <span class="spec-card-label">CP / GP</span>
+            <h3 class="spec-card-title">General Physician</h3>
+            <p class="spec-card-desc">Trusted GI, anti-inflammatory, and nutritional therapies for everyday clinical practice across India.</p>
+            <span class="spec-card-count">11 Products</span>
+            <div class="spec-card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;" data-reveal>
+          <div><span class="eyebrow">Flagship Formulations</span><h2 class="section-title" style="margin-bottom:0">Featured Products</h2></div>
+          <button class="btn btn-outline-navy" onclick="showPage('products')">View All →</button>
+        </div>
+        <div class="products-grid" id="featuredGrid" data-stagger></div>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-head text-center" data-reveal>
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Quality You Can <em>Trust</em></h2>
+        </div>
+        <div class="why-grid" data-stagger>
+          <div class="why-card"><div class="why-icon why-icon-1"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M13 2L3 6.5v7.5C3 19.3 7.4 24 13 25.5 18.6 24 23 19.3 23 14V6.5L13 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 13l3.5 3.5 6.5-6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>WHO-GMP Certified</h3><p>Manufacturing in WHO, GMP, FDA & FSSAI certified plants ensuring international quality standards.</p></div>
+          <div class="why-card"><div class="why-icon why-icon-2"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="9" r="5.5" stroke="currentColor" stroke-width="2"/><path d="M5 23c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M17 7l1.5-1.5M19 9h1.5M17 11l1.5 1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div><h3>Pharma-Grade Nutrients</h3><p>Pure, stabilized, separately coated nutrients — intact potency from first to last day.</p></div>
+          <div class="why-card"><div class="why-icon why-icon-3"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><path d="M4 13h18M13 4v18M7.5 7.5l11 11M18.5 7.5l-11 11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><h3>ICMR-NIN Guidelines</h3><p>Formulations aligned with the latest Indian Council of Medical Research national standards.</p></div>
+          <div class="why-card"><div class="why-icon why-icon-4"><svg width="26" height="26" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="9" stroke="currentColor" stroke-width="2"/><path d="M13 7v6l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>18-Month Shelf Life</h3><p>Extended shelf life with 100% potency maintained — guaranteed value and efficacy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="numbers-section" id="numbersSection">
+      <div class="numbers-bg-dots" aria-hidden="true"></div>
+      <div class="container">
+        <div class="numbers-grid" data-stagger>
+          <div class="number-item"><div class="number-value"><span class="counter" data-target="25">0</span><span>+</span></div><div class="number-label">Pharmaceutical Products</div></div>
+          <div class="number-div"></div>
+          <div class="number-item"><div class="number-value"><span class="counter" data-target="33">0</span></div><div class="number-label">Nutrients in WyVita Syrup</div></div>
+          <div class="number-div"></div>
+          <div class="number-item"><div class="number-value"><span class="counter" data-target="95">0</span><span>%+</span></div><div class="number-label">Patient Satisfaction (PSQ)</div></div>
+          <div class="number-div"></div>
+          <div class="number-item"><div class="number-value"><span class="counter" data-target="100">0</span><span>%</span></div><div class="number-label">RDA Nutrient Coverage</div></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUCTS PAGE -->
+  <div class="page" id="page-products">
+    <div class="page-hero page-hero--blue">
+      <div class="container"><span class="eyebrow" style="color:var(--teal)">Complete Portfolio</span><h1 class="page-hero-title">All Products</h1><p class="page-hero-desc">Browse our full range across all therapeutic areas.</p></div>
+    </div>
+    <div class="sticky-filter-bar" id="stickyFilter">
+      <div class="container"><div class="filter-bar-inner">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="ALL" onclick="filterProducts('ALL'); setFilterTab(this)">All</button>
+          <button class="filter-tab" data-filter="PED" onclick="filterProducts('PED'); setFilterTab(this)">Pediatrics</button>
+          <button class="filter-tab" data-filter="GYN" onclick="filterProducts('GYN'); setFilterTab(this)">Gynecology</button>
+          <button class="filter-tab" data-filter="GP" onclick="filterProducts('GP'); setFilterTab(this)">CP / GP</button>
+        </div>
+        <div class="filter-count" id="filterCount">15 products</div>
+      </div></div>
+    </div>
+    <section class="section" style="padding-top:2rem;">
+      <div class="container">
+        <div class="range-cluster range-pandofine" id="clusterPandofine" data-reveal>
+          <div class="range-header"><div class="range-dot" style="background:#1a3a8f"></div><div><h3 class="range-title">Pandofine™ Range</h3><p class="range-sub">Proton Pump Inhibitor therapies — complete gastric management</p></div><span class="range-badge">4 Products</span></div>
+          <div class="range-mini-grid" id="pandofineGrid"></div>
+        </div>
+        <div class="range-cluster range-eveelite" id="clusterEveElite" data-reveal>
+          <div class="range-header"><div class="range-dot" style="background:#e91e63"></div><div><h3 class="range-title">EveElite™ Range</h3><p class="range-sub">Complete women's intimate health and iron supplementation</p></div><span class="range-badge" style="background:rgba(233,30,99,.08);color:#e91e63">3 Products</span></div>
+          <div class="range-mini-grid" id="eveEliteGrid"></div>
+        </div>
+        <div class="range-cluster" id="clusterWyvita" data-reveal>
+          <div class="range-header"><div class="range-dot" style="background:var(--teal)"></div><div><h3 class="range-title">WyVita™ Nutritional Range</h3><p class="range-sub">India's most trusted nutritional supplement brand</p></div><span class="range-badge" style="background:rgba(10,189,227,.08);color:var(--teal)">5 Products</span></div>
+          <div class="products-grid" id="wyvitaGrid"></div>
+        </div>
+        <div id="otherSection" data-reveal>
+          <div class="cat-divider"><div class="cat-div-line"></div><span class="cat-div-label">Other Products</span><div class="cat-div-line"></div></div>
+          <div class="products-grid" id="otherGrid"></div>
+        </div>
+        <div class="products-grid" id="filteredGrid" style="display:none;" data-stagger></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SPECIALTIES PAGE -->
+  <div class="page" id="page-specialties">
+    <div class="page-hero" style="background:linear-gradient(135deg,var(--navy),#1a3a8f);">
+      <div class="container"><span class="eyebrow" style="color:var(--teal)">Our Focus</span><h1 class="page-hero-title" style="color:white">Therapeutic Areas</h1><p class="page-hero-desc" style="color:rgba(255,255,255,.7)">Three core specialties. Scientifically formulated, clinically validated products for each.</p></div>
+    </div>
+    <section class="section section--white">
+      <div class="container">
+        <div class="spec-block spec-block-ped" data-reveal>
+          <div class="spec-block-head"><div class="spec-block-icon">👶</div><div><div class="spec-block-eyebrow">PED</div><h2 class="spec-block-title">Pediatrics</h2><p class="spec-block-p">Complete nutritional and digestive support for growing children</p></div></div>
+          <div class="spec-block-grid" id="pedGrid"></div>
+        </div>
+        <div class="spec-block spec-block-gyn" data-reveal>
+          <div class="spec-block-head"><div class="spec-block-icon">🌸</div><div><div class="spec-block-eyebrow" style="color:#e91e63">GYN</div><h2 class="spec-block-title">Gynecology</h2><p class="spec-block-p">Comprehensive care for women's health — from pregnancy to intimate wellness</p></div></div>
+          <div class="spec-block-grid" id="gynGrid"></div>
+        </div>
+        <div class="spec-block spec-block-gp" data-reveal>
+          <div class="spec-block-head"><div class="spec-block-icon">🩺</div><div><div class="spec-block-eyebrow" style="color:var(--green)">CP / GP</div><h2 class="spec-block-title">General Physician</h2><p class="spec-block-p">PPI therapy, digestive enzymes, nutritional supplements & corticosteroids</p></div></div>
+          <div class="spec-block-grid" id="gpGrid"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ABOUT PAGE -->
+  <div class="page" id="page-about">
+    <section class="about-hero">
+      <div class="about-hero-mesh" aria-hidden="true"></div>
+      <div class="container"><div class="about-layout">
+        <div data-reveal>
+          <span class="eyebrow" style="color:var(--teal)">Our Story</span>
+          <h1 class="about-title">Committed to Healthcare Excellence</h1>
+          <p class="about-p">WyMedRx Pharma Private Limited is a Mumbai-based pharmaceutical company delivering scientifically formulated, clinically validated medicines. Driven by a singular mission — contributing to a <strong>Malnutrition-Free India.</strong></p>
+          <p class="about-p">We believe nutritional deficiency co-exists with virtually every disease. Every WyMedRx product is a commitment to that mission and to the health of every patient in India.</p>
+          <div class="about-features" data-stagger>
+            <div class="about-feat"><div class="about-feat-icon">🏭</div><div><strong>WHO-GMP Manufacturing</strong><small>Certified pharmaceutical plants</small></div></div>
+            <div class="about-feat"><div class="about-feat-icon">📋</div><div><strong>ICMR-NIN Formulations</strong><small>Latest national guidelines</small></div></div>
+            <div class="about-feat"><div class="about-feat-icon">🔬</div><div><strong>Pharma-Grade Nutrients</strong><small>Stabilized, separately coated</small></div></div>
+            <div class="about-feat"><div class="about-feat-icon">⏰</div><div><strong>18-Month Shelf Life</strong><small>Full potency guaranteed</small></div></div>
+          </div>
+        </div>
+        <div class="about-visual" data-reveal>
+          <div class="about-card">
+            <div class="about-card-top">
+              <svg width="44" height="44" viewBox="0 0 38 38" fill="none"><ellipse cx="19" cy="19" rx="17" ry="13" stroke="white" stroke-width="2.5"/><ellipse cx="19" cy="19" rx="10" ry="17" stroke="white" stroke-width="2.5"/><circle cx="19" cy="19" r="3" fill="white"/></svg>
+              <div><div class="about-card-brand">WyMedRx™</div><div class="about-card-city">Mumbai, India</div></div>
+            </div>
+            <div class="about-card-stats">
+              <div class="about-card-stat"><span>25+</span><small>Products</small></div>
+              <div class="about-card-stat"><span>3</span><small>Specialties</small></div>
+              <div class="about-card-stat"><span>100%</span><small>RDA</small></div>
+              <div class="about-card-stat"><span>FDA</span><small>Approved</small></div>
+            </div>
+            <div class="about-card-addr">📍 1501, Challenger Tower-2, Thakur Village, Kandivili (East), Mumbai — 400101</div>
+          </div>
+          <div class="about-float about-float-1"><span>🏆</span><div><b>WHO-GMP</b><small>Certified Plant</small></div></div>
+          <div class="about-float about-float-2"><span>⭐</span><div><b>18 Months</b><small>Shelf Life</small></div></div>
+        </div>
+      </div></div>
+    </section>
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head text-center" data-reveal><span class="eyebrow">Our Values</span><h2 class="section-title">What Drives Us</h2></div>
+        <div class="values-grid" data-stagger>
+          <div class="value-card"><div class="value-icon">🎯</div><h3>Precision</h3><p>Every formulation is precisely calibrated to therapeutic doses ensuring patients receive exactly what they need.</p></div>
+          <div class="value-card"><div class="value-icon">🌱</div><h3>Purity</h3><p>Pharma-grade, stabilized, separately coated nutrients — purity and potency throughout the entire shelf life.</p></div>
+          <div class="value-card"><div class="value-icon">❤️</div><h3>Patient-First</h3><p>Every product decision begins with the patient — their needs, comfort, and long-term wellbeing.</p></div>
+          <div class="value-card"><div class="value-icon">🔬</div><h3>Science</h3><p>Formulations backed by the latest ICMR-NIN guidelines and international pharmaceutical research.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="numbers-section">
+      <div class="numbers-bg-dots" aria-hidden="true"></div>
+      <div class="container"><div class="numbers-grid" data-stagger>
+        <div class="number-item"><div class="number-value"><span class="counter" data-target="15">0</span><span>+</span></div><div class="number-label">Products in Portfolio</div></div>
+        <div class="number-div"></div>
+        <div class="number-item"><div class="number-value"><span class="counter" data-target="3">0</span></div><div class="number-label">Therapeutic Specialties</div></div>
+        <div class="number-div"></div>
+        <div class="number-item"><div class="number-value"><span class="counter" data-target="18">0</span><span>mo</span></div><div class="number-label">Guaranteed Shelf Life</div></div>
+        <div class="number-div"></div>
+        <div class="number-item"><div class="number-value"><span>100</span><span>%</span></div><div class="number-label">GMP Compliance</div></div>
+      </div></div>
+    </section>
+  </div>
+
+  <!-- CONTACT PAGE -->
+  <div class="page" id="page-contact">
+    <div class="page-hero page-hero--blue">
+      <div class="container"><span class="eyebrow" style="color:var(--teal)">Get In Touch</span><h1 class="page-hero-title">Contact WyMedRx</h1><p class="page-hero-desc">For product information, business inquiries, or to connect with our medical representatives.</p></div>
+    </div>
+    <section class="section section--white">
+      <div class="container"><div class="contact-layout">
+        <div class="contact-info-col" data-reveal>
+          <div class="cinfo-item"><div class="cinfo-icon">📍</div><div><div class="cinfo-label">Registered Office</div><div class="cinfo-val">1501, Challenger Tower-2,<br/>Thakur Village, Kandivili (East),<br/>Mumbai — 400101</div></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon">🏥</div><div><div class="cinfo-label">Company</div><div class="cinfo-val">WyMedRx Pharma Private Limited</div></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon">💊</div><div><div class="cinfo-label">Specialties</div><div class="cinfo-val">Pediatrics · Gynecology · General Physician</div></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon">🌐</div><div><div class="cinfo-label">Slogan</div><div class="cinfo-val"><em>Serving for a Healthier Life</em></div></div></div>
+          <div class="contact-promo">
+            <div style="font-size:2rem;margin-bottom:.75rem">🤝</div>
+            <h3>Partner With Us</h3>
+            <p>Looking to expand your practice with trusted pharmaceutical products? We welcome partnerships with clinicians, hospitals, and distributors across India.</p>
+          </div>
+        </div>
+        <div data-reveal>
+          <form class="contact-form" onsubmit="submitForm(event)">
+            <h3 class="contact-form-title">Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" placeholder="Dr. Rajesh" required/></div>
+              <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma" required/></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="doctor@clinic.com" required/></div>
+            <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"/></div>
+            <div class="form-group"><label>Specialty / Purpose</label>
+              <select><option>Pediatrician — Product Inquiry</option><option>Gynecologist — Product Inquiry</option><option>General Physician — Product Inquiry</option><option>Pharmacist — Stock Inquiry</option><option>Business Partnership</option><option>Medical Representative Application</option><option>Other</option></select>
+            </div>
+            <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your inquiry..."></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;"><span>Send Message</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </form>
+        </div>
+      </div></div>
+    </section>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close-btn" onclick="closeModal()" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container"><div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="footer-logo">
+            <img src="logo.png" alt="WyMedRx Logo" height="44" style="display:block; width:auto;"/>
+            <div><div class="footer-brand-name">WyMedRx Pharma</div><div class="footer-brand-tag">Serving for a Healthier Life</div></div>
+          </div>
+          <p class="footer-brand-desc">WyMedRx Pharma Private Limited — Mumbai's trusted pharmaceutical company serving Pediatrics, Gynecology, and General Practice across India.</p>
+          <div class="footer-socials">
+            <a class="fsoc-btn" href="#" title="Facebook">f</a>
+            <a class="fsoc-btn" href="#" title="Twitter">𝕏</a>
+            <a class="fsoc-btn" href="#" title="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Products</h4><ul>
+          <li><a href="#" onclick="openModal('wyvita_syrup');showPage('products');return false;">WyVita Syrup™</a></li>
+          <li><a href="#" onclick="openModal('wyvita_tablet');showPage('products');return false;">WyVita Tablet™</a></li>
+          <li><a href="#" onclick="openModal('calxt');showPage('products');return false;">WyVita CAL-XT™</a></li>
+          <li><a href="#" onclick="openModal('digirite_syrup');showPage('products');return false;">Digirite Syrup™</a></li>
+          <li><a href="#" onclick="openModal('aperite');showPage('products');return false;">Aperite Syrup™</a></li>
+          <li><a href="#" onclick="openModal('eveelite');showPage('products');return false;">EveElite™</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Specialties</h4><ul>
+          <li><a href="#" onclick="filterProducts('PED');showPage('products');return false;">Pediatrics</a></li>
+          <li><a href="#" onclick="filterProducts('GYN');showPage('products');return false;">Gynecology</a></li>
+          <li><a href="#" onclick="filterProducts('GP');showPage('products');return false;">General Physician</a></li>
+          <li><a href="#" onclick="showPage('about');return false;">About Us</a></li>
+          <li><a href="#" onclick="showPage('contact');return false;">Contact</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Quality</h4><ul>
+          <li><a href="#">WHO-GMP Certified</a></li>
+          <li><a href="#">FDA Approved</a></li>
+          <li><a href="#">FSSAI Certified</a></li>
+          <li><a href="#">ICMR-NIN Compliant</a></li>
+        </ul>
+        <div class="footer-certs"><span>WHO-GMP</span><span>FDA</span><span>FSSAI</span></div></div>
+      </div></div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 WyMedRx Pharma Private Limited. All rights reserved.</p>
+        <p>1501, Challenger Tower-2, Thakur Village, Kandivili (East), Mumbai — 400101</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT IMAGES: place in imgs/ folder, named as per data.js img fields.
+       e.g. imgs/wyvita_syrup.png, imgs/wyvita_tablet.png, imgs/calxt.png …
+       Supported formats: .png .jpg .webp — recommended 400×400px transparent/white bg. -->
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
